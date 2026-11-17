@@ -2,3 +2,8 @@ data/
 bun.lock
 node_modules/
 .DS_Store
+claude.key
+jev.key
+output/
+cached/
+.scratch/
